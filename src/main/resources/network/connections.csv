@@ -1,0 +1,14 @@
+from_id,to_id,minutes,line,bidirectional
+HBR,MKT,4,Blue,true
+MKT,LIB,3,Blue,true
+LIB,UNI,4,Green,true
+UNI,TEC,5,Green,true
+MKT,MUS,6,Red,true
+MUS,GDN,3,Red,true
+GDN,UNI,3,Red,true
+HBR,STA,10,Express,true
+STA,TEC,8,Express,true
+STA,OLD,4,Orange,true
+OLD,AIR,12,Orange,true
+TEC,AIR,15,Airport,true
+LIB,MUS,5,Connector,true
